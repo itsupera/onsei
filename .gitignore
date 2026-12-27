@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+
+# Virtual environments and local config
+venv/
+.venv/
+.env
+
+# Caches
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Local test recordings (sample audio in data/ is tracked on purpose)
+/test.wav
+/test.webm
+
+# IDE / OS
+.idea/
+.vscode/
+*.sw?
+.DS_Store
